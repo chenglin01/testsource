@@ -1,0 +1,6 @@
+metadata:
+  title: Aplicación de ejemplo
+  description: Un contador sencillo que aumenta cada vez que pulsa el botón.
+spec:
+  fullDescription: |
+    La aplicación de ejemplo es un contador estático. Pulse el botón para aumentar en uno el número mostrado.

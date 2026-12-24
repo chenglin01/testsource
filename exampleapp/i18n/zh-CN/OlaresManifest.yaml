@@ -1,0 +1,6 @@
+metadata:
+  title: 示例应用
+  description: 每次点击按钮都会加一的简单计数器。
+spec:
+  fullDescription: |
+    示例应用是一个静态计数器。点击按钮，显示的数字便会加一。

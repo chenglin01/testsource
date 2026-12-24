@@ -1,0 +1,6 @@
+metadata:
+  title: Example App
+  description: A simple counter that increases every time you press the button.
+spec:
+  fullDescription: |
+    Example App is a static counter. Press the button to increase the displayed number by one.

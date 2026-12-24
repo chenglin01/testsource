@@ -1,0 +1,6 @@
+metadata:
+  title: App di esempio
+  description: Un semplice contatore che aumenta a ogni clic sul pulsante.
+spec:
+  fullDescription: |
+    L'app di esempio è un contatore statico. Premi il pulsante per aumentare di uno il numero visualizzato.

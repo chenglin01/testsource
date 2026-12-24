@@ -1,0 +1,6 @@
+metadata:
+  title: Beispiel-App
+  description: Ein einfacher Zähler, der sich bei jedem Klick erhöht.
+spec:
+  fullDescription: |
+    Beispiel-App ist ein statischer Zähler. Drücken Sie die Schaltfläche, um die angezeigte Zahl um eins zu erhöhen.

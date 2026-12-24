@@ -1,0 +1,6 @@
+metadata:
+  title: Bonjour
+  description: Une page web minimale qui affiche une salutation.
+spec:
+  fullDescription: |
+    Bonjour est une application web statique minimale. Ouvrez-la pour voir une salutation amicale.

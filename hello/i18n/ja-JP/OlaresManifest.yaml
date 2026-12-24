@@ -1,0 +1,6 @@
+metadata:
+  title: こんにちは
+  description: 挨拶を表示するシンプルなウェブページです。
+spec:
+  fullDescription: |
+    こんにちはは、親しみやすい挨拶を表示するシンプルな静的ウェブアプリです。

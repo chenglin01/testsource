@@ -1,0 +1,57 @@
+olaresManifest.version: "0.12.0"
+olaresManifest.type: app
+apiVersion: v3
+metadata:
+  name: hello
+  appid: hello
+  title: Hello
+  description: A minimal web page that says hello.
+  icon: https://app.cdn.olares.com/appstore/source/demo2.png
+  version: 1.0.0
+  categories:
+    - homelab
+    - agents
+  tags:
+    - lifestyle
+entrances:
+  - name: hello
+    host: hello
+    port: 80
+    title: Hello
+    icon: https://app.cdn.olares.com/appstore/source/demo2.png
+    authLevel: private
+    openMethod: window
+workloadReplicas:
+  hello: 1
+spec:
+  versionName: 1.0.0
+  runAsUser: true
+  developer: Olares Demo
+  submitter: Olares
+  supportArch:
+    - amd64
+    - arm64
+  requiredCpu: 10m
+  limitedCpu: 100m
+  requiredMemory: 16Mi
+  limitedMemory: 64Mi
+  requiredDisk: 16Mi
+  limitedDisk: 32Mi
+  fullDescription: |
+    Hello is a minimal static web application. Open it to see a friendly greeting.
+  locale:
+    - en-US
+    - zh-CN
+    - de-DE
+    - es-ES
+    - it-IT
+    - fr-FR
+    - ja-JP
+  license:
+    - text: MIT
+      url: https://opensource.org/license/mit
+options:
+  dependencies:
+    - name: olares
+      type: system
+      version: ">=1.12.6-0"

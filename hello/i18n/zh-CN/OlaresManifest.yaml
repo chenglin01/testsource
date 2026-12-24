@@ -1,0 +1,6 @@
+metadata:
+  title: 问候
+  description: 一个显示问候语的极简网页。
+spec:
+  fullDescription: |
+    问候是一个极简静态网页应用。打开应用即可看到友好的问候语。

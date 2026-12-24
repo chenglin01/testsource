@@ -1,0 +1,6 @@
+metadata:
+  title: Ciao
+  description: Una pagina web minimale che mostra un saluto.
+spec:
+  fullDescription: |
+    Ciao è un'applicazione web statica minimale. Aprila per vedere un saluto amichevole.

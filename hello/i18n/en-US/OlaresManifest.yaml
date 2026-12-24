@@ -1,0 +1,6 @@
+metadata:
+  title: Hello
+  description: A minimal web page that says hello.
+spec:
+  fullDescription: |
+    Hello is a minimal static web application. Open it to see a friendly greeting.

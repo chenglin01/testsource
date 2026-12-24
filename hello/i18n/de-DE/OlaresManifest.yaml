@@ -1,0 +1,6 @@
+metadata:
+  title: Hallo
+  description: Eine minimalistische Webseite, die Hallo sagt.
+spec:
+  fullDescription: |
+    Hallo ist eine minimalistische statische Webanwendung. Öffnen Sie die Anwendung für eine freundliche Begrüßung.

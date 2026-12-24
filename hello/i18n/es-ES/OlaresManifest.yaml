@@ -1,0 +1,6 @@
+metadata:
+  title: Hola
+  description: Una página web minimalista que muestra un saludo.
+spec:
+  fullDescription: |
+    Hola es una aplicación web estática minimalista. Ábrala para recibir un saludo amistoso.

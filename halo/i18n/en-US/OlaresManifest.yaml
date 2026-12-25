@@ -1,0 +1,42 @@
+metadata:
+  title: Halo
+  description: Powerful and easy-to-use open source website building tool
+spec:
+  fullDescription: |
+    Halo is a powerful and easy-to-use open source website building tool. With a variety of templates and plug-ins, it can help you build your ideal site.
+
+    **Features**
+
+    **Modular Architecture**
+    Halo adopts a modular architecture, with low coupling between functional modules and improved flexibility. It supports users to install and uninstall plug-ins on demand, which is convenient to operate. At the same time, it provides a plug-in development interface to ensure high scalability and maintainability.
+    - Supports installation and uninstallation of plug-ins at runtime
+    - More convenient integration of third-party platforms
+    - Unified configurable settings
+    - Supports custom models and automatically generates RESTful APIs
+    
+    **Feature-rich theme**
+    Halo provides a complete theme template mechanism for building the front-end interface. This means that users can choose different types of theme templates according to their preferences to customize the appearance of their site.
+    - Change theme dynamically
+    - Supports real-time editing and preview
+    - Multi-language support
+    - Get more with plug-ins
+    
+    **Editor**
+    Halo's rich text editor provides convenient and rich functions, including adding elements such as titles, paragraphs, quotes, lists, code blocks, and supports setting style attributes, uploading pictures, inserting videos, etc. These tools make your article creation
+    - Fully supports rich text format 
+    - Supports drag and drop image upload
+    - Supports editor extension through plug-ins
+  upgradeDescription: |
+    **1.1.32**
+
+    Requires Olares 1.12.7 or later.
+
+    Upgrade Halo to 2.27.3. Olares now sets permissions for the following directories at startup, replacing the separate permissions setup container: `/app/data/.halo2`.
+
+    Release notes: https://github.com/Halo-dev/Halo/releases/tag/v2.27.3
+
+    **1.1.31**
+
+    Upgrade Halo to 2.27.2. Fixes SVG sanitization, theme and template path checks, SEO escaping and reply notifications.
+
+    Release notes: https://github.com/Halo-dev/Halo/releases/tag/v2.27.2
